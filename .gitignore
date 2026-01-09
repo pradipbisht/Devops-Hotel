@@ -1,0 +1,12 @@
+# ignoring
+node_modules
+.env
+.DS_Store
+.vscode
+dist
+*.log
+.idea
+*.iml
+app 
+.env.local
+.env.development.local
